@@ -13,8 +13,8 @@
     <header>
         <nav>
             <ul>
-                <li><a href="{{ route('home') }}">Home</a></li>
-                <li><a href="{{ route('campeonatos') }}">Campeonatos</a></li>
+                <!-- <li><a href="{{ route('home') }}">Home</a></li> -->
+                <li><a href="{{ route('campeonatos.index') }}">Campeonatos</a></li>
                 <li><a href="{{ route('sobre') }}">Sobre</a></li>
             </ul>
         </nav>

@@ -2,30 +2,26 @@
 
 namespace App\Http\Controllers;
 
-use Illuminate\Http\Request;
+use App\Services\CampeonatoService;
 
 class CampeonatoController extends Controller
 {
     public function index()
     {
-        $campeonatos = [
-            1 => [
-                'nome' => 'Campeonato Brasileiro',
-                'status' => 'Em andamento',
-                'descricao' => 'Campeonato nacional com 20 times.'
-            ],
-            2 => [
-                'nome' => 'Copa do Brasil',
-                'status' => 'Finalizado',
-                'descricao' => 'Torneio mata-mata nacional.'
-            ],
-            3 => [
-                'nome' => 'Libertadores',
-                'status' => 'Em breve',
-                'descricao' => 'Principal torneio da América do Sul.'
-            ],
-        ];
+        $campeonatos = CampeonatoService::listar();
 
-        return view('campeonatos', compact('campeonatos'));
+        return view('campeonatos.index', compact('campeonatos'));
+    }
+
+    public function detalhe($id)
+    {
+        $campeonato = CampeonatoService::buscarPorId($id);
+
+        if (!$campeonato) {
+            abort(404);
+        }
+
+        return view('campeonatos-detalhe', compact('campeonato'));
     }
 }
+   
