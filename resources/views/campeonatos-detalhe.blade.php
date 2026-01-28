@@ -1,15 +1,19 @@
 @extends('layouts.app')
 
 @section('content')
+<div class="detail-card">
     <h1>{{ $campeonato['nome'] }}</h1>
 
-    <p><strong>Status:</strong> {{ $campeonato['status'] }}</p>
+    <span class="status {{ strtolower(str_replace(' ', '-', $campeonato['status'])) }}">
+        {{ $campeonato['status'] }}
+    </span>
 
-    <p style="margin-top: 20px;">
+    <p class="description">
         {{ $campeonato['descricao'] }}
     </p>
 
-    <a href="{{ route('campeonatos') }}">
-        <button style="margin-top: 30px;">⬅ Voltar</button>
+    <a href="{{ route('campeonatos.index') }}" class="btn back">
+        ⬅ Voltar para lista
     </a>
+</div>
 @endsection

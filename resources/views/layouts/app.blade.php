@@ -10,14 +10,15 @@
 </head>
 
 <body>
-    <header>
-        <nav>
-            <ul>
-                <!-- <li><a href="{{ route('home') }}">Home</a></li> -->
-                <li><a href="{{ route('campeonatos.index') }}">Campeonatos</a></li>
-                <li><a href="{{ route('sobre') }}">Sobre</a></li>
-            </ul>
-        </nav>
+    <header class="app-header">
+        <div class="container">
+            <a class="logo" href="{{ route('home') }}">🏆 Campeonatos</a>
+            <nav>
+                <a href="{{ route('home') }}">🏠 Home</a>
+                <a href="{{ route('home') }}">🏆 Campeonatos</a>
+                <a href="{{ route('sobre') }}">ℹ️ Sobre</a>
+            </nav>
+        </div>
     </header>
 
     <main>

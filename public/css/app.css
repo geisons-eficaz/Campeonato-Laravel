@@ -2,6 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 body {
@@ -26,7 +27,8 @@ main {
 }
 
 h1 {
-    color: #38bdf8;
+    color: #ffffff;
+    margin-bottom: 20px;
 }
 
 h2 {
@@ -66,11 +68,16 @@ p {
     padding: 20px;
     border-radius: 10px;
     text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
 }
 
 .card h2 {
     margin-bottom: 10px;
-    color: #38bdf8;
+    color: #ffffff;
+    font-size: 18px;
 }
 
 .card p {
@@ -88,3 +95,119 @@ p {
     font-weight: bold;
 }
 
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.status {
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 10px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    color: #ffffff;
+}
+
+.em-andamento {
+    background-color: #f59e0b;
+}
+
+.finalizado {
+    background-color: #10b981;
+}
+
+.em-breve {
+    background-color: #6b7280;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 15px;
+    background: #111827;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: background 0.2s ease;
+}
+
+.btn:hover {
+    background: #3b82f6;
+}
+
+/* Página de detalhe */
+
+.detail-card {
+    max-width: 100%;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.detail-card h1 {
+    margin-bottom: 15px;
+    color: #111827;
+}
+
+.description {
+    margin: 20px 0 30px;
+    line-height: 1.6;
+    color: #374151;
+}
+
+.btn.back {
+    background: #111827;
+}
+
+.btn.back:hover {
+    background: #3b82f6;
+}
+
+/* HEADER */
+
+.app-header {
+    background-color: #111827;
+    padding: 15px 0;
+    margin-bottom: 40px;
+}
+
+.app-header .container {
+    max-width: 11000px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 22px;
+    text-decoration: none;
+}
+
+.app-header nav a {
+    color: #d1d5db;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.app-header nav a:hover {
+    color: #38bdf8;
+}   
+
+.btn-home {
+    background: #3b82f6;
+    color: #ffffff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.btn-home:hover {
+    background: #2563eb;
+}
